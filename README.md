@@ -9,14 +9,14 @@ A native SKSE64 plugin for *The Elder Scrolls V: Skyrim* that modernizes renderi
 - **Reduced Redundant GPU Work** — Skips unchanged constant buffer uploads, caches sampler bindings, cuts unnecessary micro-draws during shadow passes, and throttles precipitation occlusion map updates.
 - **Sharper Texture Filtering** — Enables 16x anisotropic filtering with a configurable MIP LOD bias.
 - **Better CPU Utilization** — Reduces spin-wait overhead on GPU queries and automatically pins Skyrim to performance cores on hybrid Intel CPUs or the V-Cache CCD on AMD X3D CPUs (with an option to set a custom mask).
-- **Startup Diagnostics & Logging** — Records hardware info and periodic performance counters to `RenderEngineOverhaul.log` in your SKSE logs folder.
 
 ## Requirements
 
-- *The Elder Scrolls V: Skyrim* (SE, AE, GOG, or VR)
-- [SKSE64](https://skse.silverlock.org/)
-- [Address Library for SKSE Plugins](https://www.nexusmods.com/skyrimspecialedition/mods/32444)
+- *The Elder Scrolls V: Skyrim* (SE, AE, GOG, or VR — including 1.7.104)
+- [SKSE64](https://skse.silverlock.org/) (including 2.3.1 for 1.7.104)
 - Windows with a DirectX 11 GPU
+
+No Address Library or CommonLibSSE runtime dependency is required.
 
 ## Installation
 
@@ -51,4 +51,4 @@ This project is closed-source and not open for redistribution or modification. S
 
 ## Acknowledgments
 
-Built with [SKSE64](https://skse.silverlock.org/), [Address Library](https://www.nexusmods.com/skyrimspecialedition/mods/32444), [CommonLibSSE-NG](https://github.com/CharmedBaryon/CommonLibSSE-NG), [MinHook](https://github.com/TsudaKageyu/minhook), [xxHash](https://github.com/Cyan4973/xxHash), [spdlog](https://github.com/gabime/spdlog), [{fmt}](https://github.com/fmtlib/fmt), NVIDIA NVAPI, and AMD Anti-Lag 2.
+Built with [SKSE64](https://skse.silverlock.org/), [MinHook](https://github.com/TsudaKageyu/minhook), [xxHash](https://github.com/Cyan4973/xxHash), [spdlog](https://github.com/gabime/spdlog), [{fmt}](https://github.com/fmtlib/fmt), NVIDIA NVAPI, and AMD Anti-Lag 2.
